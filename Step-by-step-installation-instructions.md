@@ -1,0 +1,25 @@
+#### Basic install :
+
+* [**(step 1)** Clone the plugin](#wiki-step-1-clone-the-plugin)
+
+
+#### **(step 1)** Clone the plugin
+***
+
+Assuming that you have Redmine installed :
+
+```sh
+## Before install the plugin, stop Redmine!
+
+root$ su - redmine
+redmine$ cd REDMINE_ROOT/plugins
+redmine$ git clone https://github.com/jbox-web/redmine_bootstrap.git
+redmine$ git clone https://github.com/jbox-web/redmine_jenkins.git
+redmine$ cd redmine_jenkins/
+redmine$ git checkout v0.1.0
+redmine$ cd REDMINE_ROOT
+redmine$ bundle install
+redmine$ RAILS_ENV=production rake redmine:plugins:migrate
+
+## After install the plugin, start Redmine!
+```
