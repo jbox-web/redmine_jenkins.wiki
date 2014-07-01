@@ -20,9 +20,6 @@ redmine$ cd REDMINE_ROOT
 redmine$ bundle install
 redmine$ RAILS_ENV=production rake redmine:plugins:migrate
 
-# in case you are running apache2 with passenger, try this:
-redmine$   bundle install --deployment
-
 ## After install the plugin, start Redmine!
 
 ```
