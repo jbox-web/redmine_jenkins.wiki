@@ -24,4 +24,13 @@ redmine$ RAILS_ENV=production rake redmine:plugins:migrate
 redmine$   bundle install --deployment
 
 ## After install the plugin, start Redmine!
+
+```
+
+
+I got a problem, when using apache2, passenger and git-gems, like this: http://stackoverflow.com/questions/6648870/is-not-checked-out-bundle-install-does-not-fix-help
+
+```sh
+# in case you are running apache2 with passenger, try this:
+redmine$ bundle install --deployment
 ```
