@@ -16,8 +16,8 @@ redmine$ cd REDMINE_ROOT/plugins
 redmine$ git clone https://github.com/jbox-web/redmine_bootstrap_kit.git
 redmine$ git clone https://github.com/jbox-web/redmine_jenkins.git
 redmine$ cd redmine_jenkins/
-redmine$ cd REDMINE_ROOT
 redmine$ bundle install
+redmine$ cd REDMINE_ROOT
 redmine$ RAILS_ENV=production rake redmine:plugins:migrate
 
 ## After install the plugin, start Redmine!
