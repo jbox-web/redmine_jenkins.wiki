@@ -1,8 +1,5 @@
 #### Basic install :
 
-* [**(step 1)** Clone the plugin](#wiki-step-1-clone-the-plugin)
-
-
 #### **(step 1)** Clone the plugin
 ***
 
