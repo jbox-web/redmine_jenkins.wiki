@@ -8,13 +8,23 @@ Assuming that you have Redmine installed :
 ```sh
 ## Before install the plugin, stop Redmine!
 
+# Switch user
 root# su - redmine
+
+# First git clone Bootstrap Kit
 redmine$ cd REDMINE_ROOT/plugins
 redmine$ git clone https://github.com/jbox-web/redmine_bootstrap_kit.git
+redmine$ git checkout 0.2.3
+
+# Then Redmine Jenkins plugin
+redmine$ cd REDMINE_ROOT/plugins
 redmine$ git clone https://github.com/jbox-web/redmine_jenkins.git
+redmine$ git checkout 1.0.0
+
+# Install gems and migrate database
 redmine$ cd REDMINE_ROOT/
 redmine$ bundle install --without development test
-redmine$ bundle exec rake redmine:plugins:migrate RAILS_ENV=production
+redmine$ bundle exec rake redmine:plugins:migrate RAILS_ENV=production NAME=redmine_jenkins
 
 ## After install the plugin, start Redmine!
 
