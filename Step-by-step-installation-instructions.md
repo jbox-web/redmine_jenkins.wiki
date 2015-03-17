@@ -1,8 +1,5 @@
 #### Basic install :
 
-#### **(step 1)** Clone the plugin
-***
-
 Assuming that you have Redmine installed :
 
 ```sh
