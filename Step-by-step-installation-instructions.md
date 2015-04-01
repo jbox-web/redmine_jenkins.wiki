@@ -18,7 +18,7 @@ redmine$ git checkout 0.2.3
 redmine$ cd REDMINE_ROOT/plugins
 redmine$ git clone https://github.com/jbox-web/redmine_jenkins.git
 redmine$ cd redmine_jenkins/
-redmine$ git checkout 1.0.0
+redmine$ git checkout 1.0.1
 
 # Install gems and migrate database
 redmine$ cd REDMINE_ROOT/
